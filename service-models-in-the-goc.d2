@@ -1,0 +1,351 @@
+grid-columns: 2
+classes: {
+  yours: {
+    style: {
+      fill: "#BDD5EA"
+      stroke: "#577399"
+    }
+  }
+  theirs: {
+    style: {
+      fill: "#C4D7AC"
+      stroke: "#89AF5A"
+    }
+  }
+  servicemodel: {
+    width: 300
+    grid-columns: 1
+    grid-gap: 0
+    style: {
+      fill: transparent
+      stroke: "#999999"
+      stroke-dash: 3
+    }
+  }
+}
+
+(** -> **)[*]: {
+  style: {
+    stroke: "#555555"
+  }
+}
+
+custom: Service Models for Custom capabilities {
+  style: {
+    fill: transparent
+    stroke: transparent
+  }
+  grid-rows: 1
+  onprem: On-Premises service models {
+    grid-rows: 1
+    style: {
+      fill: transparent
+      stroke: "#555555"
+    }
+    onprem: On-Premises\n Self hosted {
+      class: servicemodel
+      data: Data & config {
+        class: yours
+      }
+      app: Application code {
+        class: yours
+      }
+      containers: Containers {
+        class: yours
+      }
+      scaling: Scaling {
+        class: yours
+      }
+      runtime: Runtime {
+        class: yours
+      }
+      identity: Identity {
+        class: yours
+      }
+      os: Operating System {
+        class: yours
+      }
+      virt: Virtualization {
+        class: yours
+      }
+      hw: Hardware {
+        class: yours
+      }
+      net: Networking {
+        class: yours
+      }
+      building: Data Centre {
+        class: yours
+      }
+    }
+    colocation: Co-location\n with SSC {
+      class: servicemodel
+      data: Data & config {
+        class: yours
+      }
+      app: Application code {
+        class: yours
+      }
+      containers: Containers {
+        class: yours
+      }
+      scaling: Scaling {
+        class: yours
+      }
+      runtime: Runtime {
+        class: yours
+      }
+      identity: Identity {
+        class: yours
+      }
+      os: Operating System {
+        class: yours
+      }
+      virt: Virtualization {
+        class: yours
+      }
+      hw: Hardware {
+        class: theirs
+      }
+      net: Networking {
+        class: theirs
+      }
+      building: Data Centre {
+        class: theirs
+      }
+    }
+  }
+  cloud: Cloud Service Models {
+    grid-rows: 1
+    style: {
+      fill: transparent
+      stroke: "#555555"
+    }
+    iaas: IaaS\n (Infrastructure as a Service) {
+      class: servicemodel
+      data: Data & config {
+        class: yours
+      }
+      app: Application code {
+        class: yours
+      }
+      containers: Containers {
+        class: yours
+      }
+      scaling: Scaling {
+        class: yours
+      }
+      runtime: Runtime {
+        class: yours
+      }
+      identity: Identity {
+        class: yours
+      }
+      os: Operating System {
+        class: yours
+      }
+      virt: Virtualization {
+        class: theirs
+      }
+      hw: Hardware {
+        class: theirs
+      }
+      net: Networking {
+        class: theirs
+      }
+      building: Data Centre {
+        class: theirs
+      }
+    }
+    paas: PaaS\n (Platform as a Service) {
+      class: servicemodel
+      data: Data & config {
+        class: yours
+      }
+      app: Application code {
+        class: yours
+      }
+      containers: Containers {
+        class: yours
+      }
+      scaling: Scaling {
+        class: yours
+      }
+      runtime: Runtime {
+        class: theirs
+      }
+      identity: Identity {
+        class: theirs
+      }
+      os: Operating System {
+        class: theirs
+      }
+      virt: Virtualization {
+        class: theirs
+      }
+      hw: Hardware {
+        class: theirs
+      }
+      net: Networking {
+        class: theirs
+      }
+      building: Data Centre {
+        class: theirs
+      }
+    }
+    caas: CaaS\n (Container as a Service) {
+      class: servicemodel
+      data: Data & config {
+        class: yours
+      }
+      app: Application code {
+        class: yours
+      }
+      containers: Containers {
+        class: yours
+      }
+      scaling: Scaling {
+        class: theirs
+      }
+      runtime: Runtime {
+        class: theirs
+      }
+      identity: Identity {
+        class: theirs
+      }
+      os: Operating System {
+        class: theirs
+      }
+      virt: Virtualization {
+        class: theirs
+      }
+      hw: Hardware {
+        class: theirs
+      }
+      net: Networking {
+        class: theirs
+      }
+      building: Data Centre {
+        class: theirs
+      }
+    }
+    faas: FaaS\n (Function as a Service) {
+      class: servicemodel
+      data: Data & config {
+        class: yours
+      }
+      app: Application code {
+        class: yours
+      }
+      containers: Containers {
+        class: theirs
+      }
+      scaling: Scaling {
+        class: theirs
+      }
+      runtime: Runtime {
+        class: theirs
+      }
+      identity: Identity {
+        class: theirs
+      }
+      os: Operating System {
+        class: theirs
+      }
+      virt: Virtualization {
+        class: theirs
+      }
+      hw: Hardware {
+        class: theirs
+      }
+      net: Networking {
+        class: theirs
+      }
+      building: Data Centre {
+        class: theirs
+      }
+    }
+  }
+  onprem.onprem -> onprem.colocation
+  cloud.iaas -> cloud.paas -> cloud.caas -> cloud.faas
+  onprem -> cloud
+}
+
+commodity: Service Models for Commodity capabilities {
+  direction: right
+  style: {
+    fill: transparent
+    stroke: transparent
+  }
+  saas: SaaS\n (Software as a Service) {
+    class: servicemodel
+  }
+  oss: Self hosted\n Open Source {
+    class: servicemodel
+  }
+  cots: Self hosted\n Commercial Off-the-Shelf {
+    class: servicemodel
+  }
+  cots -> oss -> saas
+}
+
+explanation: |md
+  # Business needs
+  * Rapid adaptation to fast moving operational environment
+    * Fielding new capabilities in hours/weeks/months
+    * Operational use of new technologies in days/weeks
+  * Trustworthy operational systems
+    * Reliable when things go right
+    * Mimimize impact and maximise recovery when things go wrong
+  * Support concurrent operations
+  * Enterprise visibility, divisional autonomy
+
+  ## Principles
+  * Favour Composition
+    * Create new capabilities by (re)composing trusted functionality. 
+    * Add new interoperable components to adapt to change.
+    * Choose technologies that allow composition. 
+    * Remove barriers to interoperability.
+    * Manage data access at the application layer, not the network layer. 
+  * Require Segmentation
+    * Enable rapid action, independent risk decisions within security boundaries
+    * Support concurrent operations without interferance across security boundaries
+    * Create independent failure zones: duplicate what is needed to minimize blast radius.
+  * Cultivate Expertise
+    * A unique mission requires unique uses and approaches to technology. Custom development is core competency.
+    * In-house expertise is required to adapt quickly, protect data & contain costs.
+    * Security rests on getting the technical details right.
+  * Protect Agility
+    * Make future change easier.
+    * Operating higher in the stack maintains mission focus and increases agility.
+    * Operating too high in the stack compromises portability and creates vendor lock-in.
+    * Lock-in is a gradient not a binary: Less is better. Zero is worse. Agree on Time-To-Replatform.
+    * Design for modularity, enable incremental replacement.
+  * Enable Automation
+    * Enterprise visibility is possible only with pervasive automation.
+    * Automation is the adjacent possible we create when we create data.
+    * Create data by:
+      * Favouring technologies that support programmatic introspection/reflection
+      * Building business processes around data formats like YAML instead of document formats like Excel/Word
+      * Favouring "Infrastructure as Data" over "Infrastructure as Code"
+
+  ## Custom capabilities
+  Infrastructure and security teams *must* seek to minimize/avoid IaaS at all times.
+
+  Infrastructure teams *should* prefer the service models on the right, while avoiding vendor lock-in and meeting business requirements.
+
+  ### Examples:
+  A non-exhaustive list:
+  * IaaS: Virtual Machines, Networking
+  * PaaS: Azure Kubernetes Service (Automatic), Google's Kubernetes Engine (Autopilot), Amazons Elastic Container Service
+  * CaaS: Azure Container Apps, Google's Cloud Run
+  * FaaS: Amazon's Lambda functions, Google's Cloud Functions, Azure functions
+
+  ## Commodity capabilities
+  Wherever _no-custom code is required_, teams *should* prefer commercial Saas wherever it can satisfy data sovereignty requirements.
+  ### Examples:
+  A non-exhaustive list:
+  * Slack or a self-hosted Matrix server.
+  * GitHub or a self-hosted GitLab server.
+|
+

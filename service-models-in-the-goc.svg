@@ -1,0 +1,1012 @@
+<?xml version="1.0" encoding="utf-8"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" d2Version="v0.6.7-HEAD" preserveAspectRatio="xMinYMin meet" viewBox="0 0 3491 1903"><svg id="d2-svg" class="d2-412329918" width="3491" height="1903" viewBox="-101 -101 3491 1903"><rect x="-101.000000" y="-101.000000" width="3491.000000" height="1903.000000" rx="0.000000" fill="#FFFFFF" class=" fill-N7" stroke-width="0" /><style type="text/css"><![CDATA[
+.d2-412329918 .text {
+	font-family: "d2-412329918-font-regular";
+}
+@font-face {
+	font-family: d2-412329918-font-regular;
+	src: url("data:application/font-woff;base64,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");
+}
+@font-face {
+	font-family: d2-412329918-font-semibold;
+	src: url("data:application/font-woff;base64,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");
+}
+.d2-412329918 .text-bold {
+	font-family: "d2-412329918-font-bold";
+}
+@font-face {
+	font-family: d2-412329918-font-bold;
+	src: url("data:application/font-woff;base64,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");
+}
+.d2-412329918 .text-italic {
+	font-family: "d2-412329918-font-italic";
+}
+@font-face {
+	font-family: d2-412329918-font-italic;
+	src: url("data:application/font-woff;base64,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");
+}]]></style><style type="text/css"><![CDATA[.shape {
+  shape-rendering: geometricPrecision;
+  stroke-linejoin: round;
+}
+.connection {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.blend {
+  mix-blend-mode: multiply;
+  opacity: 0.5;
+}
+
+		.d2-412329918 .fill-N1{fill:#0A0F25;}
+		.d2-412329918 .fill-N2{fill:#676C7E;}
+		.d2-412329918 .fill-N3{fill:#9499AB;}
+		.d2-412329918 .fill-N4{fill:#CFD2DD;}
+		.d2-412329918 .fill-N5{fill:#DEE1EB;}
+		.d2-412329918 .fill-N6{fill:#EEF1F8;}
+		.d2-412329918 .fill-N7{fill:#FFFFFF;}
+		.d2-412329918 .fill-B1{fill:#0D32B2;}
+		.d2-412329918 .fill-B2{fill:#0D32B2;}
+		.d2-412329918 .fill-B3{fill:#E3E9FD;}
+		.d2-412329918 .fill-B4{fill:#E3E9FD;}
+		.d2-412329918 .fill-B5{fill:#EDF0FD;}
+		.d2-412329918 .fill-B6{fill:#F7F8FE;}
+		.d2-412329918 .fill-AA2{fill:#4A6FF3;}
+		.d2-412329918 .fill-AA4{fill:#EDF0FD;}
+		.d2-412329918 .fill-AA5{fill:#F7F8FE;}
+		.d2-412329918 .fill-AB4{fill:#EDF0FD;}
+		.d2-412329918 .fill-AB5{fill:#F7F8FE;}
+		.d2-412329918 .stroke-N1{stroke:#0A0F25;}
+		.d2-412329918 .stroke-N2{stroke:#676C7E;}
+		.d2-412329918 .stroke-N3{stroke:#9499AB;}
+		.d2-412329918 .stroke-N4{stroke:#CFD2DD;}
+		.d2-412329918 .stroke-N5{stroke:#DEE1EB;}
+		.d2-412329918 .stroke-N6{stroke:#EEF1F8;}
+		.d2-412329918 .stroke-N7{stroke:#FFFFFF;}
+		.d2-412329918 .stroke-B1{stroke:#0D32B2;}
+		.d2-412329918 .stroke-B2{stroke:#0D32B2;}
+		.d2-412329918 .stroke-B3{stroke:#E3E9FD;}
+		.d2-412329918 .stroke-B4{stroke:#E3E9FD;}
+		.d2-412329918 .stroke-B5{stroke:#EDF0FD;}
+		.d2-412329918 .stroke-B6{stroke:#F7F8FE;}
+		.d2-412329918 .stroke-AA2{stroke:#4A6FF3;}
+		.d2-412329918 .stroke-AA4{stroke:#EDF0FD;}
+		.d2-412329918 .stroke-AA5{stroke:#F7F8FE;}
+		.d2-412329918 .stroke-AB4{stroke:#EDF0FD;}
+		.d2-412329918 .stroke-AB5{stroke:#F7F8FE;}
+		.d2-412329918 .background-color-N1{background-color:#0A0F25;}
+		.d2-412329918 .background-color-N2{background-color:#676C7E;}
+		.d2-412329918 .background-color-N3{background-color:#9499AB;}
+		.d2-412329918 .background-color-N4{background-color:#CFD2DD;}
+		.d2-412329918 .background-color-N5{background-color:#DEE1EB;}
+		.d2-412329918 .background-color-N6{background-color:#EEF1F8;}
+		.d2-412329918 .background-color-N7{background-color:#FFFFFF;}
+		.d2-412329918 .background-color-B1{background-color:#0D32B2;}
+		.d2-412329918 .background-color-B2{background-color:#0D32B2;}
+		.d2-412329918 .background-color-B3{background-color:#E3E9FD;}
+		.d2-412329918 .background-color-B4{background-color:#E3E9FD;}
+		.d2-412329918 .background-color-B5{background-color:#EDF0FD;}
+		.d2-412329918 .background-color-B6{background-color:#F7F8FE;}
+		.d2-412329918 .background-color-AA2{background-color:#4A6FF3;}
+		.d2-412329918 .background-color-AA4{background-color:#EDF0FD;}
+		.d2-412329918 .background-color-AA5{background-color:#F7F8FE;}
+		.d2-412329918 .background-color-AB4{background-color:#EDF0FD;}
+		.d2-412329918 .background-color-AB5{background-color:#F7F8FE;}
+		.d2-412329918 .color-N1{color:#0A0F25;}
+		.d2-412329918 .color-N2{color:#676C7E;}
+		.d2-412329918 .color-N3{color:#9499AB;}
+		.d2-412329918 .color-N4{color:#CFD2DD;}
+		.d2-412329918 .color-N5{color:#DEE1EB;}
+		.d2-412329918 .color-N6{color:#EEF1F8;}
+		.d2-412329918 .color-N7{color:#FFFFFF;}
+		.d2-412329918 .color-B1{color:#0D32B2;}
+		.d2-412329918 .color-B2{color:#0D32B2;}
+		.d2-412329918 .color-B3{color:#E3E9FD;}
+		.d2-412329918 .color-B4{color:#E3E9FD;}
+		.d2-412329918 .color-B5{color:#EDF0FD;}
+		.d2-412329918 .color-B6{color:#F7F8FE;}
+		.d2-412329918 .color-AA2{color:#4A6FF3;}
+		.d2-412329918 .color-AA4{color:#EDF0FD;}
+		.d2-412329918 .color-AA5{color:#F7F8FE;}
+		.d2-412329918 .color-AB4{color:#EDF0FD;}
+		.d2-412329918 .color-AB5{color:#F7F8FE;}.appendix text.text{fill:#0A0F25}.md{--color-fg-default:#0A0F25;--color-fg-muted:#676C7E;--color-fg-subtle:#9499AB;--color-canvas-default:#FFFFFF;--color-canvas-subtle:#EEF1F8;--color-border-default:#0D32B2;--color-border-muted:#0D32B2;--color-neutral-muted:#EEF1F8;--color-accent-fg:#0D32B2;--color-accent-emphasis:#0D32B2;--color-attention-subtle:#676C7E;--color-danger-fg:red;}.sketch-overlay-B1{fill:url(#streaks-darker);mix-blend-mode:lighten}.sketch-overlay-B2{fill:url(#streaks-darker);mix-blend-mode:lighten}.sketch-overlay-B3{fill:url(#streaks-bright);mix-blend-mode:darken}.sketch-overlay-B4{fill:url(#streaks-bright);mix-blend-mode:darken}.sketch-overlay-B5{fill:url(#streaks-bright);mix-blend-mode:darken}.sketch-overlay-B6{fill:url(#streaks-bright);mix-blend-mode:darken}.sketch-overlay-AA2{fill:url(#streaks-dark);mix-blend-mode:overlay}.sketch-overlay-AA4{fill:url(#streaks-bright);mix-blend-mode:darken}.sketch-overlay-AA5{fill:url(#streaks-bright);mix-blend-mode:darken}.sketch-overlay-AB4{fill:url(#streaks-bright);mix-blend-mode:darken}.sketch-overlay-AB5{fill:url(#streaks-bright);mix-blend-mode:darken}.sketch-overlay-N1{fill:url(#streaks-darker);mix-blend-mode:lighten}.sketch-overlay-N2{fill:url(#streaks-dark);mix-blend-mode:overlay}.sketch-overlay-N3{fill:url(#streaks-normal);mix-blend-mode:color-burn}.sketch-overlay-N4{fill:url(#streaks-normal);mix-blend-mode:color-burn}.sketch-overlay-N5{fill:url(#streaks-bright);mix-blend-mode:darken}.sketch-overlay-N6{fill:url(#streaks-bright);mix-blend-mode:darken}.sketch-overlay-N7{fill:url(#streaks-bright);mix-blend-mode:darken}.light-code{display: block}.dark-code{display: none}]]></style><style type="text/css">.d2-412329918 .md em,
+.d2-412329918 .md dfn {
+  font-family: "d2-412329918-font-italic";
+}
+
+.d2-412329918 .md b,
+.d2-412329918 .md strong {
+  font-family: "d2-412329918-font-bold";
+}
+
+.d2-412329918 .md code,
+.d2-412329918 .md kbd,
+.d2-412329918 .md pre,
+.d2-412329918 .md samp {
+  font-family: "d2-412329918-font-mono";
+  font-size: 1em;
+}
+
+.d2-412329918 .md {
+  tab-size: 4;
+}
+
+/* variables are provided in d2renderers/d2svg/d2svg.go */
+
+.d2-412329918 .md {
+  -ms-text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+  margin: 0;
+  color: var(--color-fg-default);
+  background-color: transparent; /* we don't want to define the background color */
+  font-family: "d2-412329918-font-regular";
+  font-size: 16px;
+  line-height: 1.5;
+  word-wrap: break-word;
+}
+
+.d2-412329918 .md details,
+.d2-412329918 .md figcaption,
+.d2-412329918 .md figure {
+  display: block;
+}
+
+.d2-412329918 .md summary {
+  display: list-item;
+}
+
+.d2-412329918 .md [hidden] {
+  display: none !important;
+}
+
+.d2-412329918 .md a {
+  background-color: transparent;
+  color: var(--color-accent-fg);
+  text-decoration: none;
+}
+
+.d2-412329918 .md a:active,
+.d2-412329918 .md a:hover {
+  outline-width: 0;
+}
+
+.d2-412329918 .md abbr[title] {
+  border-bottom: none;
+  text-decoration: underline dotted;
+}
+
+.d2-412329918 .md dfn {
+  font-style: italic;
+}
+
+.d2-412329918 .md h1 {
+  margin: 0.67em 0;
+  padding-bottom: 0.3em;
+  font-size: 2em;
+  border-bottom: 1px solid var(--color-border-muted);
+}
+
+.d2-412329918 .md mark {
+  background-color: var(--color-attention-subtle);
+  color: var(--color-text-primary);
+}
+
+.d2-412329918 .md small {
+  font-size: 90%;
+}
+
+.d2-412329918 .md sub,
+.d2-412329918 .md sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+.d2-412329918 .md sub {
+  bottom: -0.25em;
+}
+
+.d2-412329918 .md sup {
+  top: -0.5em;
+}
+
+.d2-412329918 .md img {
+  border-style: none;
+  max-width: 100%;
+  box-sizing: content-box;
+  background-color: var(--color-canvas-default);
+}
+
+.d2-412329918 .md figure {
+  margin: 1em 40px;
+}
+
+.d2-412329918 .md hr {
+  box-sizing: content-box;
+  overflow: hidden;
+  background: transparent;
+  border-bottom: 1px solid var(--color-border-muted);
+  height: 0.25em;
+  padding: 0;
+  margin: 24px 0;
+  background-color: var(--color-border-default);
+  border: 0;
+}
+
+.d2-412329918 .md input {
+  font: inherit;
+  margin: 0;
+  overflow: visible;
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+.d2-412329918 .md [type="button"],
+.d2-412329918 .md [type="reset"],
+.d2-412329918 .md [type="submit"] {
+  -webkit-appearance: button;
+}
+
+.d2-412329918 .md [type="button"]::-moz-focus-inner,
+.d2-412329918 .md [type="reset"]::-moz-focus-inner,
+.d2-412329918 .md [type="submit"]::-moz-focus-inner {
+  border-style: none;
+  padding: 0;
+}
+
+.d2-412329918 .md [type="button"]:-moz-focusring,
+.d2-412329918 .md [type="reset"]:-moz-focusring,
+.d2-412329918 .md [type="submit"]:-moz-focusring {
+  outline: 1px dotted ButtonText;
+}
+
+.d2-412329918 .md [type="checkbox"],
+.d2-412329918 .md [type="radio"] {
+  box-sizing: border-box;
+  padding: 0;
+}
+
+.d2-412329918 .md [type="number"]::-webkit-inner-spin-button,
+.d2-412329918 .md [type="number"]::-webkit-outer-spin-button {
+  height: auto;
+}
+
+.d2-412329918 .md [type="search"] {
+  -webkit-appearance: textfield;
+  outline-offset: -2px;
+}
+
+.d2-412329918 .md [type="search"]::-webkit-search-cancel-button,
+.d2-412329918 .md [type="search"]::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+
+.d2-412329918 .md ::-webkit-input-placeholder {
+  color: inherit;
+  opacity: 0.54;
+}
+
+.d2-412329918 .md ::-webkit-file-upload-button {
+  -webkit-appearance: button;
+  font: inherit;
+}
+
+.d2-412329918 .md a:hover {
+  text-decoration: underline;
+}
+
+.d2-412329918 .md hr::before {
+  display: table;
+  content: "";
+}
+
+.d2-412329918 .md hr::after {
+  display: table;
+  clear: both;
+  content: "";
+}
+
+.d2-412329918 .md table {
+  border-spacing: 0;
+  border-collapse: collapse;
+  display: block;
+  width: max-content;
+  max-width: 100%;
+  overflow: auto;
+}
+
+.d2-412329918 .md td,
+.d2-412329918 .md th {
+  padding: 0;
+}
+
+.d2-412329918 .md details summary {
+  cursor: pointer;
+}
+
+.d2-412329918 .md details:not([open]) > *:not(summary) {
+  display: none !important;
+}
+
+.d2-412329918 .md kbd {
+  display: inline-block;
+  padding: 3px 5px;
+  color: var(--color-fg-default);
+  vertical-align: middle;
+  background-color: var(--color-canvas-subtle);
+  border: solid 1px var(--color-neutral-muted);
+  border-bottom-color: var(--color-neutral-muted);
+  border-radius: 6px;
+  box-shadow: inset 0 -1px 0 var(--color-neutral-muted);
+}
+
+.d2-412329918 .md h1,
+.d2-412329918 .md h2,
+.d2-412329918 .md h3,
+.d2-412329918 .md h4,
+.d2-412329918 .md h5,
+.d2-412329918 .md h6 {
+  margin-top: 24px;
+  margin-bottom: 16px;
+  font-weight: 400;
+  line-height: 1.25;
+  font-family: "d2-412329918-font-semibold";
+}
+
+.d2-412329918 .md h2 {
+  padding-bottom: 0.3em;
+  font-size: 1.5em;
+  border-bottom: 1px solid var(--color-border-muted);
+}
+
+.d2-412329918 .md h3 {
+  font-size: 1.25em;
+}
+
+.d2-412329918 .md h4 {
+  font-size: 1em;
+}
+
+.d2-412329918 .md h5 {
+  font-size: 0.875em;
+}
+
+.d2-412329918 .md h6 {
+  font-size: 0.85em;
+  color: var(--color-fg-muted);
+}
+
+.d2-412329918 .md p {
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.d2-412329918 .md blockquote {
+  margin: 0;
+  padding: 0 1em;
+  color: var(--color-fg-muted);
+  border-left: 0.25em solid var(--color-border-default);
+}
+
+.d2-412329918 .md ul,
+.d2-412329918 .md ol {
+  margin-top: 0;
+  margin-bottom: 0;
+  padding-left: 2em;
+}
+
+.d2-412329918 .md ol ol,
+.d2-412329918 .md ul ol {
+  list-style-type: lower-roman;
+}
+
+.d2-412329918 .md ul ul ol,
+.d2-412329918 .md ul ol ol,
+.d2-412329918 .md ol ul ol,
+.d2-412329918 .md ol ol ol {
+  list-style-type: lower-alpha;
+}
+
+.d2-412329918 .md dd {
+  margin-left: 0;
+}
+
+.d2-412329918 .md pre {
+  margin-top: 0;
+  margin-bottom: 0;
+  word-wrap: normal;
+}
+
+.d2-412329918 .md ::placeholder {
+  color: var(--color-fg-subtle);
+  opacity: 1;
+}
+
+.d2-412329918 .md input::-webkit-outer-spin-button,
+.d2-412329918 .md input::-webkit-inner-spin-button {
+  margin: 0;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.d2-412329918 .md::before {
+  display: table;
+  content: "";
+}
+
+.d2-412329918 .md::after {
+  display: table;
+  clear: both;
+  content: "";
+}
+
+.d2-412329918 .md > *:first-child {
+  margin-top: 0 !important;
+}
+
+.d2-412329918 .md > *:last-child {
+  margin-bottom: 0 !important;
+}
+
+.d2-412329918 .md a:not([href]) {
+  color: inherit;
+  text-decoration: none;
+}
+
+.d2-412329918 .md .absent {
+  color: var(--color-danger-fg);
+}
+
+.d2-412329918 .md .anchor {
+  float: left;
+  padding-right: 4px;
+  margin-left: -20px;
+  line-height: 1;
+}
+
+.d2-412329918 .md .anchor:focus {
+  outline: none;
+}
+
+.d2-412329918 .md p,
+.d2-412329918 .md blockquote,
+.d2-412329918 .md ul,
+.d2-412329918 .md ol,
+.d2-412329918 .md dl,
+.d2-412329918 .md table,
+.d2-412329918 .md pre,
+.d2-412329918 .md details {
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+.d2-412329918 .md blockquote > :first-child {
+  margin-top: 0;
+}
+
+.d2-412329918 .md blockquote > :last-child {
+  margin-bottom: 0;
+}
+
+.d2-412329918 .md sup > a::before {
+  content: "[";
+}
+
+.d2-412329918 .md sup > a::after {
+  content: "]";
+}
+
+.d2-412329918 .md h1:hover .anchor,
+.d2-412329918 .md h2:hover .anchor,
+.d2-412329918 .md h3:hover .anchor,
+.d2-412329918 .md h4:hover .anchor,
+.d2-412329918 .md h5:hover .anchor,
+.d2-412329918 .md h6:hover .anchor {
+  text-decoration: none;
+}
+
+.d2-412329918 .md h1 tt,
+.d2-412329918 .md h1 code,
+.d2-412329918 .md h2 tt,
+.d2-412329918 .md h2 code,
+.d2-412329918 .md h3 tt,
+.d2-412329918 .md h3 code,
+.d2-412329918 .md h4 tt,
+.d2-412329918 .md h4 code,
+.d2-412329918 .md h5 tt,
+.d2-412329918 .md h5 code,
+.d2-412329918 .md h6 tt,
+.d2-412329918 .md h6 code {
+  padding: 0 0.2em;
+  font-size: inherit;
+}
+
+.d2-412329918 .md ul.no-list,
+.d2-412329918 .md ol.no-list {
+  padding: 0;
+  list-style-type: none;
+}
+
+.d2-412329918 .md ol[type="1"] {
+  list-style-type: decimal;
+}
+
+.d2-412329918 .md ol[type="a"] {
+  list-style-type: lower-alpha;
+}
+
+.d2-412329918 .md ol[type="i"] {
+  list-style-type: lower-roman;
+}
+
+.d2-412329918 .md div > ol:not([type]) {
+  list-style-type: decimal;
+}
+
+.d2-412329918 .md ul ul,
+.d2-412329918 .md ul ol,
+.d2-412329918 .md ol ol,
+.d2-412329918 .md ol ul {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.d2-412329918 .md li > p {
+  margin-top: 16px;
+}
+
+.d2-412329918 .md li + li {
+  margin-top: 0.25em;
+}
+
+.d2-412329918 .md dl {
+  padding: 0;
+}
+
+.d2-412329918 .md dl dt {
+  padding: 0;
+  margin-top: 16px;
+  font-size: 1em;
+  font-style: italic;
+  font-family: "d2-412329918-font-semibold";
+}
+
+.d2-412329918 .md dl dd {
+  padding: 0 16px;
+  margin-bottom: 16px;
+}
+
+.d2-412329918 .md table th {
+  font-family: "d2-412329918-font-semibold";
+}
+
+.d2-412329918 .md table th,
+.d2-412329918 .md table td {
+  padding: 6px 13px;
+  border: 1px solid var(--color-border-default);
+}
+
+.d2-412329918 .md table tr {
+  background-color: var(--color-canvas-default);
+  border-top: 1px solid var(--color-border-muted);
+}
+
+.d2-412329918 .md table tr:nth-child(2n) {
+  background-color: var(--color-canvas-subtle);
+}
+
+.d2-412329918 .md table img {
+  background-color: transparent;
+}
+
+.d2-412329918 .md img[align="right"] {
+  padding-left: 20px;
+}
+
+.d2-412329918 .md img[align="left"] {
+  padding-right: 20px;
+}
+
+.d2-412329918 .md span.frame {
+  display: block;
+  overflow: hidden;
+}
+
+.d2-412329918 .md span.frame > span {
+  display: block;
+  float: left;
+  width: auto;
+  padding: 7px;
+  margin: 13px 0 0;
+  overflow: hidden;
+  border: 1px solid var(--color-border-default);
+}
+
+.d2-412329918 .md span.frame span img {
+  display: block;
+  float: left;
+}
+
+.d2-412329918 .md span.frame span span {
+  display: block;
+  padding: 5px 0 0;
+  clear: both;
+  color: var(--color-fg-default);
+}
+
+.d2-412329918 .md span.align-center {
+  display: block;
+  overflow: hidden;
+  clear: both;
+}
+
+.d2-412329918 .md span.align-center > span {
+  display: block;
+  margin: 13px auto 0;
+  overflow: hidden;
+  text-align: center;
+}
+
+.d2-412329918 .md span.align-center span img {
+  margin: 0 auto;
+  text-align: center;
+}
+
+.d2-412329918 .md span.align-right {
+  display: block;
+  overflow: hidden;
+  clear: both;
+}
+
+.d2-412329918 .md span.align-right > span {
+  display: block;
+  margin: 13px 0 0;
+  overflow: hidden;
+  text-align: right;
+}
+
+.d2-412329918 .md span.align-right span img {
+  margin: 0;
+  text-align: right;
+}
+
+.d2-412329918 .md span.float-left {
+  display: block;
+  float: left;
+  margin-right: 13px;
+  overflow: hidden;
+}
+
+.d2-412329918 .md span.float-left span {
+  margin: 13px 0 0;
+}
+
+.d2-412329918 .md span.float-right {
+  display: block;
+  float: right;
+  margin-left: 13px;
+  overflow: hidden;
+}
+
+.d2-412329918 .md span.float-right > span {
+  display: block;
+  margin: 13px auto 0;
+  overflow: hidden;
+  text-align: right;
+}
+
+.d2-412329918 .md code,
+.d2-412329918 .md tt {
+  padding: 0.2em 0.4em;
+  margin: 0;
+  font-size: 85%;
+  background-color: var(--color-neutral-muted);
+  border-radius: 6px;
+}
+
+.d2-412329918 .md code br,
+.d2-412329918 .md tt br {
+  display: none;
+}
+
+.d2-412329918 .md del code {
+  text-decoration: inherit;
+}
+
+.d2-412329918 .md pre code {
+  font-size: 100%;
+}
+
+.d2-412329918 .md pre > code {
+  padding: 0;
+  margin: 0;
+  word-break: normal;
+  white-space: pre;
+  background: transparent;
+  border: 0;
+}
+
+.d2-412329918 .md .highlight {
+  margin-bottom: 16px;
+}
+
+.d2-412329918 .md .highlight pre {
+  margin-bottom: 0;
+  word-break: normal;
+}
+
+.d2-412329918 .md .highlight pre,
+.d2-412329918 .md pre {
+  padding: 16px;
+  overflow: auto;
+  font-size: 85%;
+  line-height: 1.45;
+  background-color: var(--color-canvas-subtle);
+  border-radius: 6px;
+}
+
+.d2-412329918 .md pre code,
+.d2-412329918 .md pre tt {
+  display: inline;
+  max-width: auto;
+  padding: 0;
+  margin: 0;
+  overflow: visible;
+  line-height: inherit;
+  word-wrap: normal;
+  background-color: transparent;
+  border: 0;
+}
+
+.d2-412329918 .md .csv-data td,
+.d2-412329918 .md .csv-data th {
+  padding: 5px;
+  overflow: hidden;
+  font-size: 12px;
+  line-height: 1;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.d2-412329918 .md .csv-data .blob-num {
+  padding: 10px 8px 9px;
+  text-align: right;
+  background: var(--color-canvas-default);
+  border: 0;
+}
+
+.d2-412329918 .md .csv-data tr {
+  border-top: 0;
+}
+
+.d2-412329918 .md .csv-data th {
+  font-family: "d2-412329918-font-semibold";
+  background: var(--color-canvas-subtle);
+  border-top: 0;
+}
+
+.d2-412329918 .md .footnotes {
+  font-size: 12px;
+  color: var(--color-fg-muted);
+  border-top: 1px solid var(--color-border-default);
+}
+
+.d2-412329918 .md .footnotes ol {
+  padding-left: 16px;
+}
+
+.d2-412329918 .md .footnotes li {
+  position: relative;
+}
+
+.d2-412329918 .md .footnotes li:target::before {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  bottom: -8px;
+  left: -24px;
+  pointer-events: none;
+  content: "";
+  border: 2px solid var(--color-accent-emphasis);
+  border-radius: 6px;
+}
+
+.d2-412329918 .md .footnotes li:target {
+  color: var(--color-fg-default);
+}
+
+.d2-412329918 .md .task-list-item {
+  list-style-type: none;
+}
+
+.d2-412329918 .md .task-list-item label {
+  font-weight: 400;
+}
+
+.d2-412329918 .md .task-list-item.enabled label {
+  cursor: pointer;
+}
+
+.d2-412329918 .md .task-list-item + .task-list-item {
+  margin-top: 3px;
+}
+
+.d2-412329918 .md .task-list-item .handle {
+  display: none;
+}
+
+.d2-412329918 .md .task-list-item-checkbox {
+  margin: 0 0.2em 0.25em -1.6em;
+  vertical-align: middle;
+}
+
+.d2-412329918 .md .contains-task-list:dir(rtl) .task-list-item-checkbox {
+  margin: 0 -1.6em 0.25em 0.2em;
+}
+</style><g id="custom"><g class="shape" ><rect x="0.000000" y="0.000000" width="2360.000000" height="1022.000000" stroke="transparent" fill="transparent" style="stroke-width:2;" /></g><text x="1180.000000" y="33.000000" fill="#0A0F25" class="text fill-N1" style="text-anchor:middle;font-size:28px">Service Models for Custom capabilities</text></g><g id="commodity"><g class="shape" ><rect x="0.000000" y="1103.000000" width="2360.000000" height="598.000000" stroke="transparent" fill="transparent" style="stroke-width:2;" /></g><text x="1180.000000" y="1090.000000" fill="#0A0F25" class="text fill-N1" style="text-anchor:middle;font-size:28px">Service Models for Commodity capabilities</text></g><g id="explanation"><g class="shape" ></g><g><foreignObject requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" x="2400.000000" y="0.000000" width="889" height="1701"><div xmlns="http://www.w3.org/1999/xhtml" class="md"><h1>Business needs</h1>
+<ul>
+<li>Rapid adaptation to fast moving operational environment
+<ul>
+<li>Fielding new capabilities in hours/weeks/months</li>
+<li>Operational use of new technologies in days/weeks</li>
+</ul>
+</li>
+<li>Trustworthy operational systems
+<ul>
+<li>Reliable when things go right</li>
+<li>Mimimize impact and maximise recovery when things go wrong</li>
+</ul>
+</li>
+<li>Support concurrent operations</li>
+<li>Enterprise visibility, divisional autonomy</li>
+</ul>
+<h2>Principles</h2>
+<ul>
+<li>Favour Composition
+<ul>
+<li>Create new capabilities by (re)composing trusted functionality.</li>
+<li>Add new interoperable components to adapt to change.</li>
+<li>Choose technologies that allow composition.</li>
+<li>Remove barriers to interoperability.</li>
+<li>Manage data access at the application layer, not the network layer.</li>
+</ul>
+</li>
+<li>Require Segmentation
+<ul>
+<li>Enable rapid action, independent risk decisions within security boundaries</li>
+<li>Support concurrent operations without interferance across security boundaries</li>
+<li>Create independent failure zones: duplicate what is needed to minimize blast radius.</li>
+</ul>
+</li>
+<li>Cultivate Expertise
+<ul>
+<li>A unique mission requires unique uses and approaches to technology. Custom development is core competency.</li>
+<li>In-house expertise is required to adapt quickly, protect data &amp; contain costs.</li>
+<li>Security rests on getting the technical details right.</li>
+</ul>
+</li>
+<li>Protect Agility
+<ul>
+<li>Make future change easier.</li>
+<li>Operating higher in the stack maintains mission focus and increases agility.</li>
+<li>Operating too high in the stack compromises portability and creates vendor lock-in.</li>
+<li>Lock-in is a gradient not a binary: Less is better. Zero is worse. Agree on Time-To-Replatform.</li>
+<li>Design for modularity, enable incremental replacement.</li>
+</ul>
+</li>
+<li>Enable Automation
+<ul>
+<li>Enterprise visibility is possible only with pervasive automation.</li>
+<li>Automation is the adjacent possible we create when we create data.</li>
+<li>Create data by:
+<ul>
+<li>Favouring technologies that support programmatic introspection/reflection</li>
+<li>Building business processes around data formats like YAML instead of document formats like Excel/Word</li>
+<li>Favouring &quot;Infrastructure as Data&quot; over &quot;Infrastructure as Code&quot;</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<h2>Custom capabilities</h2>
+<p>Infrastructure and security teams <em>must</em> seek to minimize/avoid IaaS at all times.</p>
+<p>Infrastructure teams <em>should</em> prefer the service models on the right, while avoiding vendor lock-in and meeting business requirements.</p>
+<h3>Examples:</h3>
+<p>A non-exhaustive list:</p>
+<ul>
+<li>IaaS: Virtual Machines, Networking</li>
+<li>PaaS: Azure Kubernetes Service (Automatic), Google's Kubernetes Engine (Autopilot), Amazons Elastic Container Service</li>
+<li>CaaS: Azure Container Apps, Google's Cloud Run</li>
+<li>FaaS: Amazon's Lambda functions, Google's Cloud Functions, Azure functions</li>
+</ul>
+<h2>Commodity capabilities</h2>
+<p>Wherever <em>no-custom code is required</em>, teams <em>should</em> prefer commercial Saas wherever it can satisfy data sovereignty requirements.</p>
+<h3>Examples:</h3>
+<p>A non-exhaustive list:</p>
+<ul>
+<li>Slack or a self-hosted Matrix server.</li>
+<li>GitHub or a self-hosted GitLab server.</li>
+</ul>
+</div></foreignObject></g></g><g id="custom.onprem"><g class="shape" ><rect x="60.000000" y="60.000000" width="760.000000" height="902.000000" stroke="#555555" fill="transparent" style="stroke-width:2;" /></g><text x="440.000000" y="89.000000" fill="#0A0F25" class="text fill-N1" style="text-anchor:middle;font-size:24px">On-Premises service models</text></g><g id="custom.cloud"><g class="shape" ><rect x="860.000000" y="60.000000" width="1440.000000" height="902.000000" stroke="#555555" fill="transparent" style="stroke-width:2;" /></g><text x="1580.000000" y="89.000000" fill="#0A0F25" class="text fill-N1" style="text-anchor:middle;font-size:24px">Cloud Service Models</text></g><g id="commodity.saas" class="servicemodel"><g class="shape" ><rect x="830.000000" y="1133.000000" width="300.000000" height="95.000000" stroke="#999999" fill="transparent" style="stroke-width:2;stroke-dasharray:6.000000,5.919384;" /></g><text x="980.000000" y="1177.000000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:24px"><tspan x="980.000000" dy="0.000000">SaaS</tspan><tspan x="980.000000" dy="27.500000"> (Software as a Service)</tspan></text></g><g id="commodity.oss" class="servicemodel"><g class="shape" ><rect x="430.000000" y="1133.000000" width="300.000000" height="95.000000" stroke="#999999" fill="transparent" style="stroke-width:2;stroke-dasharray:6.000000,5.919384;" /></g><text x="580.000000" y="1177.000000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:24px"><tspan x="580.000000" dy="0.000000">Self hosted</tspan><tspan x="580.000000" dy="27.500000"> Open Source</tspan></text></g><g id="commodity.cots" class="servicemodel"><g class="shape" ><rect x="30.000000" y="1133.000000" width="300.000000" height="95.000000" stroke="#999999" fill="transparent" style="stroke-width:2;stroke-dasharray:6.000000,5.919384;" /></g><text x="180.000000" y="1177.000000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:24px"><tspan x="180.000000" dy="0.000000">Self hosted</tspan><tspan x="180.000000" dy="27.500000"> Commercial Off-the-Shelf</tspan></text></g><g id="custom.onprem.onprem" class="servicemodel"><g class="shape" ><rect x="120.000000" y="120.000000" width="300.000000" height="782.000000" stroke="#999999" fill="transparent" style="stroke-width:2;stroke-dasharray:6.000000,5.919384;" /></g><text x="270.000000" y="145.000000" fill="#0A0F25" class="text fill-N1" style="text-anchor:middle;font-size:20px"><tspan x="270.000000" dy="0.000000">On-Premises</tspan><tspan x="270.000000" dy="23.000000"> Self hosted</tspan></text></g><g id="custom.onprem.colocation" class="servicemodel"><g class="shape" ><rect x="460.000000" y="120.000000" width="300.000000" height="782.000000" stroke="#999999" fill="transparent" style="stroke-width:2;stroke-dasharray:6.000000,5.919384;" /></g><text x="610.000000" y="145.000000" fill="#0A0F25" class="text fill-N1" style="text-anchor:middle;font-size:20px"><tspan x="610.000000" dy="0.000000">Co-location</tspan><tspan x="610.000000" dy="23.000000"> with SSC</tspan></text></g><g id="custom.cloud.iaas" class="servicemodel"><g class="shape" ><rect x="920.000000" y="120.000000" width="300.000000" height="782.000000" stroke="#999999" fill="transparent" style="stroke-width:2;stroke-dasharray:6.000000,5.919384;" /></g><text x="1070.000000" y="145.000000" fill="#0A0F25" class="text fill-N1" style="text-anchor:middle;font-size:20px"><tspan x="1070.000000" dy="0.000000">IaaS</tspan><tspan x="1070.000000" dy="23.000000"> (Infrastructure as a Service)</tspan></text></g><g id="custom.cloud.paas" class="servicemodel"><g class="shape" ><rect x="1260.000000" y="120.000000" width="300.000000" height="782.000000" stroke="#999999" fill="transparent" style="stroke-width:2;stroke-dasharray:6.000000,5.919384;" /></g><text x="1410.000000" y="145.000000" fill="#0A0F25" class="text fill-N1" style="text-anchor:middle;font-size:20px"><tspan x="1410.000000" dy="0.000000">PaaS</tspan><tspan x="1410.000000" dy="23.000000"> (Platform as a Service)</tspan></text></g><g id="custom.cloud.caas" class="servicemodel"><g class="shape" ><rect x="1600.000000" y="120.000000" width="300.000000" height="782.000000" stroke="#999999" fill="transparent" style="stroke-width:2;stroke-dasharray:6.000000,5.919384;" /></g><text x="1750.000000" y="145.000000" fill="#0A0F25" class="text fill-N1" style="text-anchor:middle;font-size:20px"><tspan x="1750.000000" dy="0.000000">CaaS</tspan><tspan x="1750.000000" dy="23.000000"> (Container as a Service)</tspan></text></g><g id="custom.cloud.faas" class="servicemodel"><g class="shape" ><rect x="1940.000000" y="120.000000" width="300.000000" height="782.000000" stroke="#999999" fill="transparent" style="stroke-width:2;stroke-dasharray:6.000000,5.919384;" /></g><text x="2090.000000" y="145.000000" fill="#0A0F25" class="text fill-N1" style="text-anchor:middle;font-size:20px"><tspan x="2090.000000" dy="0.000000">FaaS</tspan><tspan x="2090.000000" dy="23.000000"> (Function as a Service)</tspan></text></g><g id="custom.onprem.onprem.data" class="yours"><g class="shape" ><rect x="184.000000" y="176.000000" width="172.000000" height="66.000000" stroke="#577399" fill="#BDD5EA" style="stroke-width:2;" /></g><text x="270.000000" y="214.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Data &amp; config</text></g><g id="custom.onprem.onprem.app" class="yours"><g class="shape" ><rect x="184.000000" y="242.000000" width="172.000000" height="66.000000" stroke="#577399" fill="#BDD5EA" style="stroke-width:2;" /></g><text x="270.000000" y="280.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Application code</text></g><g id="custom.onprem.onprem.containers" class="yours"><g class="shape" ><rect x="184.000000" y="308.000000" width="172.000000" height="66.000000" stroke="#577399" fill="#BDD5EA" style="stroke-width:2;" /></g><text x="270.000000" y="346.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Containers</text></g><g id="custom.onprem.onprem.scaling" class="yours"><g class="shape" ><rect x="184.000000" y="374.000000" width="172.000000" height="66.000000" stroke="#577399" fill="#BDD5EA" style="stroke-width:2;" /></g><text x="270.000000" y="412.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Scaling</text></g><g id="custom.onprem.onprem.runtime" class="yours"><g class="shape" ><rect x="184.000000" y="440.000000" width="172.000000" height="66.000000" stroke="#577399" fill="#BDD5EA" style="stroke-width:2;" /></g><text x="270.000000" y="478.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Runtime</text></g><g id="custom.onprem.onprem.identity" class="yours"><g class="shape" ><rect x="184.000000" y="506.000000" width="172.000000" height="66.000000" stroke="#577399" fill="#BDD5EA" style="stroke-width:2;" /></g><text x="270.000000" y="544.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Identity</text></g><g id="custom.onprem.onprem.os" class="yours"><g class="shape" ><rect x="184.000000" y="572.000000" width="172.000000" height="66.000000" stroke="#577399" fill="#BDD5EA" style="stroke-width:2;" /></g><text x="270.000000" y="610.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Operating System</text></g><g id="custom.onprem.onprem.virt" class="yours"><g class="shape" ><rect x="184.000000" y="638.000000" width="172.000000" height="66.000000" stroke="#577399" fill="#BDD5EA" style="stroke-width:2;" /></g><text x="270.000000" y="676.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Virtualization</text></g><g id="custom.onprem.onprem.hw" class="yours"><g class="shape" ><rect x="184.000000" y="704.000000" width="172.000000" height="66.000000" stroke="#577399" fill="#BDD5EA" style="stroke-width:2;" /></g><text x="270.000000" y="742.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Hardware</text></g><g id="custom.onprem.onprem.net" class="yours"><g class="shape" ><rect x="184.000000" y="770.000000" width="172.000000" height="66.000000" stroke="#577399" fill="#BDD5EA" style="stroke-width:2;" /></g><text x="270.000000" y="808.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Networking</text></g><g id="custom.onprem.onprem.building" class="yours"><g class="shape" ><rect x="184.000000" y="836.000000" width="172.000000" height="66.000000" stroke="#577399" fill="#BDD5EA" style="stroke-width:2;" /></g><text x="270.000000" y="874.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Data Centre</text></g><g id="custom.onprem.colocation.data" class="yours"><g class="shape" ><rect x="524.000000" y="176.000000" width="172.000000" height="66.000000" stroke="#577399" fill="#BDD5EA" style="stroke-width:2;" /></g><text x="610.000000" y="214.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Data &amp; config</text></g><g id="custom.onprem.colocation.app" class="yours"><g class="shape" ><rect x="524.000000" y="242.000000" width="172.000000" height="66.000000" stroke="#577399" fill="#BDD5EA" style="stroke-width:2;" /></g><text x="610.000000" y="280.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Application code</text></g><g id="custom.onprem.colocation.containers" class="yours"><g class="shape" ><rect x="524.000000" y="308.000000" width="172.000000" height="66.000000" stroke="#577399" fill="#BDD5EA" style="stroke-width:2;" /></g><text x="610.000000" y="346.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Containers</text></g><g id="custom.onprem.colocation.scaling" class="yours"><g class="shape" ><rect x="524.000000" y="374.000000" width="172.000000" height="66.000000" stroke="#577399" fill="#BDD5EA" style="stroke-width:2;" /></g><text x="610.000000" y="412.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Scaling</text></g><g id="custom.onprem.colocation.runtime" class="yours"><g class="shape" ><rect x="524.000000" y="440.000000" width="172.000000" height="66.000000" stroke="#577399" fill="#BDD5EA" style="stroke-width:2;" /></g><text x="610.000000" y="478.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Runtime</text></g><g id="custom.onprem.colocation.identity" class="yours"><g class="shape" ><rect x="524.000000" y="506.000000" width="172.000000" height="66.000000" stroke="#577399" fill="#BDD5EA" style="stroke-width:2;" /></g><text x="610.000000" y="544.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Identity</text></g><g id="custom.onprem.colocation.os" class="yours"><g class="shape" ><rect x="524.000000" y="572.000000" width="172.000000" height="66.000000" stroke="#577399" fill="#BDD5EA" style="stroke-width:2;" /></g><text x="610.000000" y="610.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Operating System</text></g><g id="custom.onprem.colocation.virt" class="yours"><g class="shape" ><rect x="524.000000" y="638.000000" width="172.000000" height="66.000000" stroke="#577399" fill="#BDD5EA" style="stroke-width:2;" /></g><text x="610.000000" y="676.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Virtualization</text></g><g id="custom.onprem.colocation.hw" class="theirs"><g class="shape" ><rect x="524.000000" y="704.000000" width="172.000000" height="66.000000" stroke="#89AF5A" fill="#C4D7AC" style="stroke-width:2;" /></g><text x="610.000000" y="742.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Hardware</text></g><g id="custom.onprem.colocation.net" class="theirs"><g class="shape" ><rect x="524.000000" y="770.000000" width="172.000000" height="66.000000" stroke="#89AF5A" fill="#C4D7AC" style="stroke-width:2;" /></g><text x="610.000000" y="808.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Networking</text></g><g id="custom.onprem.colocation.building" class="theirs"><g class="shape" ><rect x="524.000000" y="836.000000" width="172.000000" height="66.000000" stroke="#89AF5A" fill="#C4D7AC" style="stroke-width:2;" /></g><text x="610.000000" y="874.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Data Centre</text></g><g id="custom.cloud.iaas.data" class="yours"><g class="shape" ><rect x="984.000000" y="176.000000" width="172.000000" height="66.000000" stroke="#577399" fill="#BDD5EA" style="stroke-width:2;" /></g><text x="1070.000000" y="214.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Data &amp; config</text></g><g id="custom.cloud.iaas.app" class="yours"><g class="shape" ><rect x="984.000000" y="242.000000" width="172.000000" height="66.000000" stroke="#577399" fill="#BDD5EA" style="stroke-width:2;" /></g><text x="1070.000000" y="280.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Application code</text></g><g id="custom.cloud.iaas.containers" class="yours"><g class="shape" ><rect x="984.000000" y="308.000000" width="172.000000" height="66.000000" stroke="#577399" fill="#BDD5EA" style="stroke-width:2;" /></g><text x="1070.000000" y="346.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Containers</text></g><g id="custom.cloud.iaas.scaling" class="yours"><g class="shape" ><rect x="984.000000" y="374.000000" width="172.000000" height="66.000000" stroke="#577399" fill="#BDD5EA" style="stroke-width:2;" /></g><text x="1070.000000" y="412.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Scaling</text></g><g id="custom.cloud.iaas.runtime" class="yours"><g class="shape" ><rect x="984.000000" y="440.000000" width="172.000000" height="66.000000" stroke="#577399" fill="#BDD5EA" style="stroke-width:2;" /></g><text x="1070.000000" y="478.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Runtime</text></g><g id="custom.cloud.iaas.identity" class="yours"><g class="shape" ><rect x="984.000000" y="506.000000" width="172.000000" height="66.000000" stroke="#577399" fill="#BDD5EA" style="stroke-width:2;" /></g><text x="1070.000000" y="544.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Identity</text></g><g id="custom.cloud.iaas.os" class="yours"><g class="shape" ><rect x="984.000000" y="572.000000" width="172.000000" height="66.000000" stroke="#577399" fill="#BDD5EA" style="stroke-width:2;" /></g><text x="1070.000000" y="610.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Operating System</text></g><g id="custom.cloud.iaas.virt" class="theirs"><g class="shape" ><rect x="984.000000" y="638.000000" width="172.000000" height="66.000000" stroke="#89AF5A" fill="#C4D7AC" style="stroke-width:2;" /></g><text x="1070.000000" y="676.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Virtualization</text></g><g id="custom.cloud.iaas.hw" class="theirs"><g class="shape" ><rect x="984.000000" y="704.000000" width="172.000000" height="66.000000" stroke="#89AF5A" fill="#C4D7AC" style="stroke-width:2;" /></g><text x="1070.000000" y="742.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Hardware</text></g><g id="custom.cloud.iaas.net" class="theirs"><g class="shape" ><rect x="984.000000" y="770.000000" width="172.000000" height="66.000000" stroke="#89AF5A" fill="#C4D7AC" style="stroke-width:2;" /></g><text x="1070.000000" y="808.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Networking</text></g><g id="custom.cloud.iaas.building" class="theirs"><g class="shape" ><rect x="984.000000" y="836.000000" width="172.000000" height="66.000000" stroke="#89AF5A" fill="#C4D7AC" style="stroke-width:2;" /></g><text x="1070.000000" y="874.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Data Centre</text></g><g id="custom.cloud.paas.data" class="yours"><g class="shape" ><rect x="1324.000000" y="176.000000" width="172.000000" height="66.000000" stroke="#577399" fill="#BDD5EA" style="stroke-width:2;" /></g><text x="1410.000000" y="214.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Data &amp; config</text></g><g id="custom.cloud.paas.app" class="yours"><g class="shape" ><rect x="1324.000000" y="242.000000" width="172.000000" height="66.000000" stroke="#577399" fill="#BDD5EA" style="stroke-width:2;" /></g><text x="1410.000000" y="280.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Application code</text></g><g id="custom.cloud.paas.containers" class="yours"><g class="shape" ><rect x="1324.000000" y="308.000000" width="172.000000" height="66.000000" stroke="#577399" fill="#BDD5EA" style="stroke-width:2;" /></g><text x="1410.000000" y="346.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Containers</text></g><g id="custom.cloud.paas.scaling" class="yours"><g class="shape" ><rect x="1324.000000" y="374.000000" width="172.000000" height="66.000000" stroke="#577399" fill="#BDD5EA" style="stroke-width:2;" /></g><text x="1410.000000" y="412.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Scaling</text></g><g id="custom.cloud.paas.runtime" class="theirs"><g class="shape" ><rect x="1324.000000" y="440.000000" width="172.000000" height="66.000000" stroke="#89AF5A" fill="#C4D7AC" style="stroke-width:2;" /></g><text x="1410.000000" y="478.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Runtime</text></g><g id="custom.cloud.paas.identity" class="theirs"><g class="shape" ><rect x="1324.000000" y="506.000000" width="172.000000" height="66.000000" stroke="#89AF5A" fill="#C4D7AC" style="stroke-width:2;" /></g><text x="1410.000000" y="544.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Identity</text></g><g id="custom.cloud.paas.os" class="theirs"><g class="shape" ><rect x="1324.000000" y="572.000000" width="172.000000" height="66.000000" stroke="#89AF5A" fill="#C4D7AC" style="stroke-width:2;" /></g><text x="1410.000000" y="610.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Operating System</text></g><g id="custom.cloud.paas.virt" class="theirs"><g class="shape" ><rect x="1324.000000" y="638.000000" width="172.000000" height="66.000000" stroke="#89AF5A" fill="#C4D7AC" style="stroke-width:2;" /></g><text x="1410.000000" y="676.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Virtualization</text></g><g id="custom.cloud.paas.hw" class="theirs"><g class="shape" ><rect x="1324.000000" y="704.000000" width="172.000000" height="66.000000" stroke="#89AF5A" fill="#C4D7AC" style="stroke-width:2;" /></g><text x="1410.000000" y="742.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Hardware</text></g><g id="custom.cloud.paas.net" class="theirs"><g class="shape" ><rect x="1324.000000" y="770.000000" width="172.000000" height="66.000000" stroke="#89AF5A" fill="#C4D7AC" style="stroke-width:2;" /></g><text x="1410.000000" y="808.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Networking</text></g><g id="custom.cloud.paas.building" class="theirs"><g class="shape" ><rect x="1324.000000" y="836.000000" width="172.000000" height="66.000000" stroke="#89AF5A" fill="#C4D7AC" style="stroke-width:2;" /></g><text x="1410.000000" y="874.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Data Centre</text></g><g id="custom.cloud.caas.data" class="yours"><g class="shape" ><rect x="1664.000000" y="176.000000" width="172.000000" height="66.000000" stroke="#577399" fill="#BDD5EA" style="stroke-width:2;" /></g><text x="1750.000000" y="214.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Data &amp; config</text></g><g id="custom.cloud.caas.app" class="yours"><g class="shape" ><rect x="1664.000000" y="242.000000" width="172.000000" height="66.000000" stroke="#577399" fill="#BDD5EA" style="stroke-width:2;" /></g><text x="1750.000000" y="280.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Application code</text></g><g id="custom.cloud.caas.containers" class="yours"><g class="shape" ><rect x="1664.000000" y="308.000000" width="172.000000" height="66.000000" stroke="#577399" fill="#BDD5EA" style="stroke-width:2;" /></g><text x="1750.000000" y="346.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Containers</text></g><g id="custom.cloud.caas.scaling" class="theirs"><g class="shape" ><rect x="1664.000000" y="374.000000" width="172.000000" height="66.000000" stroke="#89AF5A" fill="#C4D7AC" style="stroke-width:2;" /></g><text x="1750.000000" y="412.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Scaling</text></g><g id="custom.cloud.caas.runtime" class="theirs"><g class="shape" ><rect x="1664.000000" y="440.000000" width="172.000000" height="66.000000" stroke="#89AF5A" fill="#C4D7AC" style="stroke-width:2;" /></g><text x="1750.000000" y="478.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Runtime</text></g><g id="custom.cloud.caas.identity" class="theirs"><g class="shape" ><rect x="1664.000000" y="506.000000" width="172.000000" height="66.000000" stroke="#89AF5A" fill="#C4D7AC" style="stroke-width:2;" /></g><text x="1750.000000" y="544.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Identity</text></g><g id="custom.cloud.caas.os" class="theirs"><g class="shape" ><rect x="1664.000000" y="572.000000" width="172.000000" height="66.000000" stroke="#89AF5A" fill="#C4D7AC" style="stroke-width:2;" /></g><text x="1750.000000" y="610.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Operating System</text></g><g id="custom.cloud.caas.virt" class="theirs"><g class="shape" ><rect x="1664.000000" y="638.000000" width="172.000000" height="66.000000" stroke="#89AF5A" fill="#C4D7AC" style="stroke-width:2;" /></g><text x="1750.000000" y="676.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Virtualization</text></g><g id="custom.cloud.caas.hw" class="theirs"><g class="shape" ><rect x="1664.000000" y="704.000000" width="172.000000" height="66.000000" stroke="#89AF5A" fill="#C4D7AC" style="stroke-width:2;" /></g><text x="1750.000000" y="742.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Hardware</text></g><g id="custom.cloud.caas.net" class="theirs"><g class="shape" ><rect x="1664.000000" y="770.000000" width="172.000000" height="66.000000" stroke="#89AF5A" fill="#C4D7AC" style="stroke-width:2;" /></g><text x="1750.000000" y="808.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Networking</text></g><g id="custom.cloud.caas.building" class="theirs"><g class="shape" ><rect x="1664.000000" y="836.000000" width="172.000000" height="66.000000" stroke="#89AF5A" fill="#C4D7AC" style="stroke-width:2;" /></g><text x="1750.000000" y="874.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Data Centre</text></g><g id="custom.cloud.faas.data" class="yours"><g class="shape" ><rect x="2004.000000" y="176.000000" width="172.000000" height="66.000000" stroke="#577399" fill="#BDD5EA" style="stroke-width:2;" /></g><text x="2090.000000" y="214.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Data &amp; config</text></g><g id="custom.cloud.faas.app" class="yours"><g class="shape" ><rect x="2004.000000" y="242.000000" width="172.000000" height="66.000000" stroke="#577399" fill="#BDD5EA" style="stroke-width:2;" /></g><text x="2090.000000" y="280.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Application code</text></g><g id="custom.cloud.faas.containers" class="theirs"><g class="shape" ><rect x="2004.000000" y="308.000000" width="172.000000" height="66.000000" stroke="#89AF5A" fill="#C4D7AC" style="stroke-width:2;" /></g><text x="2090.000000" y="346.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Containers</text></g><g id="custom.cloud.faas.scaling" class="theirs"><g class="shape" ><rect x="2004.000000" y="374.000000" width="172.000000" height="66.000000" stroke="#89AF5A" fill="#C4D7AC" style="stroke-width:2;" /></g><text x="2090.000000" y="412.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Scaling</text></g><g id="custom.cloud.faas.runtime" class="theirs"><g class="shape" ><rect x="2004.000000" y="440.000000" width="172.000000" height="66.000000" stroke="#89AF5A" fill="#C4D7AC" style="stroke-width:2;" /></g><text x="2090.000000" y="478.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Runtime</text></g><g id="custom.cloud.faas.identity" class="theirs"><g class="shape" ><rect x="2004.000000" y="506.000000" width="172.000000" height="66.000000" stroke="#89AF5A" fill="#C4D7AC" style="stroke-width:2;" /></g><text x="2090.000000" y="544.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Identity</text></g><g id="custom.cloud.faas.os" class="theirs"><g class="shape" ><rect x="2004.000000" y="572.000000" width="172.000000" height="66.000000" stroke="#89AF5A" fill="#C4D7AC" style="stroke-width:2;" /></g><text x="2090.000000" y="610.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Operating System</text></g><g id="custom.cloud.faas.virt" class="theirs"><g class="shape" ><rect x="2004.000000" y="638.000000" width="172.000000" height="66.000000" stroke="#89AF5A" fill="#C4D7AC" style="stroke-width:2;" /></g><text x="2090.000000" y="676.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Virtualization</text></g><g id="custom.cloud.faas.hw" class="theirs"><g class="shape" ><rect x="2004.000000" y="704.000000" width="172.000000" height="66.000000" stroke="#89AF5A" fill="#C4D7AC" style="stroke-width:2;" /></g><text x="2090.000000" y="742.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Hardware</text></g><g id="custom.cloud.faas.net" class="theirs"><g class="shape" ><rect x="2004.000000" y="770.000000" width="172.000000" height="66.000000" stroke="#89AF5A" fill="#C4D7AC" style="stroke-width:2;" /></g><text x="2090.000000" y="808.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Networking</text></g><g id="custom.cloud.faas.building" class="theirs"><g class="shape" ><rect x="2004.000000" y="836.000000" width="172.000000" height="66.000000" stroke="#89AF5A" fill="#C4D7AC" style="stroke-width:2;" /></g><text x="2090.000000" y="874.500000" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Data Centre</text></g><g id="custom.onprem.(onprem -&gt; colocation)[0]"><marker id="mk-1596209026" markerWidth="10.000000" markerHeight="12.000000" refX="7.000000" refY="6.000000" viewBox="0.000000 0.000000 10.000000 12.000000" orient="auto" markerUnits="userSpaceOnUse"> <polygon points="0.000000,0.000000 10.000000,6.000000 0.000000,12.000000" fill="#555555" class="connection" stroke-width="2" /> </marker><path d="M 422.000000 511.000000 L 456.000000 511.000000" stroke="#555555" fill="none" class="connection" style="stroke-width:2;" marker-end="url(#mk-1596209026)" mask="url(#d2-412329918)" /></g><g id="custom.cloud.(iaas -&gt; paas)[0]"><path d="M 1222.000000 511.000000 L 1256.000000 511.000000" stroke="#555555" fill="none" class="connection" style="stroke-width:2;" marker-end="url(#mk-1596209026)" mask="url(#d2-412329918)" /></g><g id="custom.cloud.(paas -&gt; caas)[0]"><path d="M 1562.000000 511.000000 L 1596.000000 511.000000" stroke="#555555" fill="none" class="connection" style="stroke-width:2;" marker-end="url(#mk-1596209026)" mask="url(#d2-412329918)" /></g><g id="custom.cloud.(caas -&gt; faas)[0]"><path d="M 1902.000000 511.000000 L 1936.000000 511.000000" stroke="#555555" fill="none" class="connection" style="stroke-width:2;" marker-end="url(#mk-1596209026)" mask="url(#d2-412329918)" /></g><g id="custom.(onprem -&gt; cloud)[0]"><path d="M 822.000000 511.000000 L 856.000000 511.000000" stroke="#555555" fill="none" class="connection" style="stroke-width:2;" marker-end="url(#mk-1596209026)" mask="url(#d2-412329918)" /></g><g id="commodity.(cots -&gt; oss)[0]"><path d="M 332.000000 1180.500000 C 370.000000 1180.500000 390.000000 1180.500000 426.000000 1180.500000" stroke="#555555" fill="none" class="connection" style="stroke-width:2;" marker-end="url(#mk-1596209026)" mask="url(#d2-412329918)" /></g><g id="commodity.(oss -&gt; saas)[0]"><path d="M 732.000000 1180.500000 C 770.000000 1180.500000 790.000000 1180.500000 826.000000 1180.500000" stroke="#555555" fill="none" class="connection" style="stroke-width:2;" marker-end="url(#mk-1596209026)" mask="url(#d2-412329918)" /></g><mask id="d2-412329918" maskUnits="userSpaceOnUse" x="-101" y="-101" width="3491" height="1903">
+<rect x="-101" y="-101" width="3491" height="1903" fill="white"></rect>
+<rect x="955.500000" y="5.000000" width="449" height="36" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="932.000000" y="1062.000000" width="496" height="36" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="2400.000000" y="0.000000" width="889" height="1701" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="299.000000" y="65.000000" width="282" height="31" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="1473.500000" y="65.000000" width="213" height="31" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="857.000000" y="1153.000000" width="246" height="55" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="510.500000" y="1153.000000" width="139" height="55" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="41.500000" y="1153.000000" width="277" height="55" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="216.500000" y="125.000000" width="107" height="46" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="561.500000" y="125.000000" width="97" height="46" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="953.500000" y="125.000000" width="233" height="46" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="1315.000000" y="125.000000" width="190" height="46" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="1650.000000" y="125.000000" width="200" height="46" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="1994.500000" y="125.000000" width="191" height="46" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="223.000000" y="198.500000" width="94" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="210.500000" y="264.500000" width="119" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="231.000000" y="330.500000" width="78" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="244.000000" y="396.500000" width="52" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="240.000000" y="462.500000" width="60" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="241.500000" y="528.500000" width="57" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="206.500000" y="594.500000" width="127" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="221.000000" y="660.500000" width="98" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="235.500000" y="726.500000" width="69" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="228.000000" y="792.500000" width="84" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="228.500000" y="858.500000" width="83" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="563.000000" y="198.500000" width="94" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="550.500000" y="264.500000" width="119" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="571.000000" y="330.500000" width="78" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="584.000000" y="396.500000" width="52" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="580.000000" y="462.500000" width="60" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="581.500000" y="528.500000" width="57" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="546.500000" y="594.500000" width="127" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="561.000000" y="660.500000" width="98" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="575.500000" y="726.500000" width="69" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="568.000000" y="792.500000" width="84" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="568.500000" y="858.500000" width="83" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="1023.000000" y="198.500000" width="94" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="1010.500000" y="264.500000" width="119" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="1031.000000" y="330.500000" width="78" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="1044.000000" y="396.500000" width="52" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="1040.000000" y="462.500000" width="60" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="1041.500000" y="528.500000" width="57" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="1006.500000" y="594.500000" width="127" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="1021.000000" y="660.500000" width="98" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="1035.500000" y="726.500000" width="69" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="1028.000000" y="792.500000" width="84" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="1028.500000" y="858.500000" width="83" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="1363.000000" y="198.500000" width="94" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="1350.500000" y="264.500000" width="119" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="1371.000000" y="330.500000" width="78" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="1384.000000" y="396.500000" width="52" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="1380.000000" y="462.500000" width="60" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="1381.500000" y="528.500000" width="57" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="1346.500000" y="594.500000" width="127" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="1361.000000" y="660.500000" width="98" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="1375.500000" y="726.500000" width="69" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="1368.000000" y="792.500000" width="84" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="1368.500000" y="858.500000" width="83" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="1703.000000" y="198.500000" width="94" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="1690.500000" y="264.500000" width="119" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="1711.000000" y="330.500000" width="78" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="1724.000000" y="396.500000" width="52" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="1720.000000" y="462.500000" width="60" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="1721.500000" y="528.500000" width="57" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="1686.500000" y="594.500000" width="127" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="1701.000000" y="660.500000" width="98" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="1715.500000" y="726.500000" width="69" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="1708.000000" y="792.500000" width="84" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="1708.500000" y="858.500000" width="83" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="2043.000000" y="198.500000" width="94" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="2030.500000" y="264.500000" width="119" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="2051.000000" y="330.500000" width="78" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="2064.000000" y="396.500000" width="52" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="2060.000000" y="462.500000" width="60" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="2061.500000" y="528.500000" width="57" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="2026.500000" y="594.500000" width="127" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="2041.000000" y="660.500000" width="98" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="2055.500000" y="726.500000" width="69" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="2048.000000" y="792.500000" width="84" height="21" fill="rgba(0,0,0,0.75)"></rect>
+<rect x="2048.500000" y="858.500000" width="83" height="21" fill="rgba(0,0,0,0.75)"></rect>
+</mask></svg></svg>
