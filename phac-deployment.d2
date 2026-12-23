@@ -1,4 +1,25 @@
-direction: down
+vars: {
+  d2-config: {
+    # This is a little complicated for dagre or elk
+    layout-engine: tala
+  }
+}
+
+(*** -> ***)[*]: {
+  style: {
+    stroke: "#999999"
+  }
+}
+(*** <- ***)[*]: {
+  style: {
+    stroke: "#999999"
+  }
+}
+(*** <-> ***)[*]: {
+  style: {
+    stroke: "#999999"
+  }
+}
 
 explanation: |md
   # DMIA deployment architecture
@@ -27,53 +48,59 @@ explanation: |md
 # codesql sast
 # Dependabot dependency scanning
 # secrets scanning
-gh: GitHub {
-  icon: ./icons/gcp/github.svg
+gh: Dev Loop {
+  layout: cycle {center: hub}
+  near: center-right
+  hub: GitHub {
+    icon: https://raw.githubusercontent.com/sleepycat/diagrams/refs/heads/main/icons/github/logo.svg
+    shape: image
+  }
   style: {
     stroke: "#000000"
     fill: "#ffffff"
   }
 
-  pr: Pull Request {
-    icon: ./icons/gcp/git-pull-request.svg
-    shape: image
-    width: 30
-    height: 50
-  }
-
   branch: Branch {
-    icon: ./icons/gcp/git-branch.svg
+    icon: https://raw.githubusercontent.com/sleepycat/diagrams/refs/heads/main/icons/github/branch.svg
     shape: image
-    width: 30
-    height: 50
-  }
-
-  merge: Merge {
-    icon: ./icons/gcp/git-merge.svg
-    shape: image
-    width: 30
-    height: 50
+    width: 50
+    height: 60
   }
 
   commit: Commit {
-    icon: ./icons/gcp/git-commit.svg
+    icon: https://raw.githubusercontent.com/sleepycat/diagrams/refs/heads/main/icons/github/commit.svg
     shape: image
-    width: 30
-    height: 50
+    width: 50
+    height: 60
   }
 
-  branch -> commit
-  commit -> pr: vulnerability scan
-  pr -> merge: code review
-  merge -> branch
+  pr: Pull Request {
+    icon: https://raw.githubusercontent.com/sleepycat/diagrams/refs/heads/main/icons/github/pull-request.svg
+    shape: image
+    width: 50
+    height: 60
+  }
+
+  merge: Merge {
+    icon: https://raw.githubusercontent.com/sleepycat/diagrams/refs/heads/main/icons/github/merge.svg
+    shape: image
+    width: 50
+    height: 60
+  }
+
+  branch -> commit: Add improved code
+  commit -> pr: Ask to incorporate\nimproved code
+  pr -> merge: Team reviews code
+  merge -> branch: make workspace for\nnew improvements
 }
 
 internet: The Internet {
-  icon: ./icons/gcp/my_cloud.svg
+  icon: https://raw.githubusercontent.com/sleepycat/diagrams/refs/heads/main/icons/gcp/my_cloud.svg
   shape: image
 }
 
 letsencrypt: Let's Encrypt {
+  # icon: https://raw.githubusercontent.com/sleepycat/diagrams/refs/heads/main/icons/letsencrypt/logo.svg
   icon: ./icons/letsencrypt/logo.svg
   shape: image
 }
@@ -85,14 +112,14 @@ gcp: Google Cloud {
   }
 
   scc: Security Command Center {
-    icon: ./icons/gcp/security_command_center.svg
+    icon: https://raw.githubusercontent.com/sleepycat/diagrams/refs/heads/main/icons/gcp/security_command_center.svg
     style: {
       stroke: "#808080"
       fill: "#ffffff"
     }
   }
 
-  project: Project {
+  project: Project (1 application per project) {
     style: {
       stroke: "#ffffff"
       fill: "#e1f6fe"
@@ -100,8 +127,6 @@ gcp: Google Cloud {
 
     vpc: User managed VPC 10.1.0.0./16 {
       style: {
-        stroke: blue
-        font-color: blue
         stroke-dash: 3
         fill: transparent
       }
@@ -114,7 +139,7 @@ gcp: Google Cloud {
           fill: transparent
         }
         clouddns: Cloud DNS {
-          icon: ./icons/gcp/cloud_dns.svg
+          icon: https://raw.githubusercontent.com/sleepycat/diagrams/refs/heads/main/icons/gcp/cloud_dns.svg
           style: {
             stroke: "#808080"
             fill: "#ffffff"
@@ -122,7 +147,7 @@ gcp: Google Cloud {
         }
 
         registry: Artifact Registry {
-          icon: ./icons/gcp/artifact_registry.svg
+          icon: https://raw.githubusercontent.com/sleepycat/diagrams/refs/heads/main/icons/gcp/artifact_registry.svg
           style: {
             stroke: "#808080"
             fill: "#ffffff"
@@ -130,42 +155,30 @@ gcp: Google Cloud {
         }
 
         k8s: GKE Autopilot Cluster/Managed PaaS {
-          style: {
-            stroke: blue
-            font-color: blue
-            fill: transparent
+          flux: GitOps operator {
+            icon: https://raw.githubusercontent.com/sleepycat/diagrams/refs/heads/main/icons/flux/logo.svg
+            shape: image
           }
 
           ingress: Google Managed Ingress {
-            icon: ./icons/kubernetes/pod.svg
+            icon: https://raw.githubusercontent.com/sleepycat/diagrams/refs/heads/main/icons/kubernetes/pod.svg
             shape: image
           }
 
           certmanager: Cert Manager {
-            icon: ./icons/certmanager/logo.svg
+            icon: https://raw.githubusercontent.com/sleepycat/diagrams/refs/heads/main/icons/certmanager/logo.svg
             shape: image
           }
 
           container: Low attack surface container {
-            style: {
-              stroke: black
-              font-color: black
-              fill: transparent
-            }
-
             django: Django App {
-              icon: ./icons/django/logo.svg
+              icon: https://raw.githubusercontent.com/sleepycat/diagrams/refs/heads/main/icons/django/logo.svg
               shape: image
             }
           }
 
           pg: HA PostgreSQL Cluster {
-            icon: ./icons/cloudnativepg/logo.svg
-            shape: image
-          }
-
-          flux: GitOps operator {
-            icon: ./icons/flux/logo.svg
+            icon: https://raw.githubusercontent.com/sleepycat/diagrams/refs/heads/main/icons/cloudnativepg/logo.svg
             shape: image
           }
 
@@ -174,6 +187,11 @@ gcp: Google Cloud {
         }
       }
     }
+  }
+  gcpicon: "" {
+    icon: https://upload.wikimedia.org/wikipedia/commons/5/51/Google_Cloud_logo.svg
+    width: 400
+    shape: image
   }
 }
 
